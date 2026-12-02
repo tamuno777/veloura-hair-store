@@ -1,0 +1,6 @@
+{
+  "name": "VELOURA HAIR",
+  "description": "Luxury raw and virgin hair extensions, HD lace frontals, and custom units with real-time order tracking and automated customer notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
